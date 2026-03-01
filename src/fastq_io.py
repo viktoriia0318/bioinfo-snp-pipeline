@@ -30,12 +30,12 @@ def read_fastq(path: Path) -> Iterator[FastqRead]:
             yield FastqRead(name=name[1:], seq=seq, qual=qual)
 
 
-def phred_scores(qual: str) -> list[int]:
+def phred_score(qual: str) -> list[int]:
     return [ord(c) - 33 for c in qual]
 
 
 # Example usage
-path = Path("fastq.txt")
+#path = Path("fastq.txt")
 
-for read in read_fastq(path):
-    print(phred_scores(read.qual))
+#for read in read_fastq(path):
+   # print(phred_scores(read.qual))

@@ -13,7 +13,7 @@ def best_hamming_alignment(
     ref: str,
     read: FastqRead,
     max_mismatches: int = 6
-) -> Alignment | None:
+) -> Alignment:
 
     seq = read.seq
     seq_length = len(seq)

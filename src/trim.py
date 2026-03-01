@@ -1,6 +1,6 @@
 from fastq_io import FastqRead, phred_score
 
-def trim_read(read:FastqRead, min_q:int=20, min_length:int=30)-> FastqRead | None:
+def trim_read(read:FastqRead, min_q:int=20, min_length:int=30)-> FastqRead:
     qs = phred_score(read.qual)
     cut = len(qs)
 

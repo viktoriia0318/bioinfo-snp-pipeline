@@ -64,7 +64,7 @@ def write_fastq(path: Path, reads) -> None:
 
 #seq = random_dna(800)
 #res = simulate_reads(seq)
-#path = Path('fastq.txt')
+#path = Path('fastq.fastq')
 #write_fastq(path, res)
 
 
